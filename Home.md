@@ -10,8 +10,7 @@ Each report can also create a PDF version.
 The tool is free. It has no licence, no vendor server and no telemetry. It reads your tenant through Microsoft Graph with an app registration that you create and own, using read-only permissions, and evaluates around 225 rules in memory on your workstation. Tenant data is never written to disk and never leaves your environment.
 
 ## Start here
-
-![Getting started in five steps: install the tool, register the app in your tenant with read permissions and admin consent, check the permissions, run the assessment, and read the reports; then suppress the findings you accept and run again.](images/getting-started.svg)
+<img width="720" height="216" alt="getting-started" src="https://github.com/user-attachments/assets/52888bd9-84f2-47d3-9016-99fad176db86" />
 
 1. [Install the tool](Installing) on a Windows 11 workstation.
 2. [Create the app registration](App-registration) in your tenant and grant it the read permissions.
