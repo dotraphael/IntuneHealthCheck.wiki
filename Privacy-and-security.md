@@ -12,7 +12,7 @@ Intune HealthCheck runs on your own computer, signs in with an app registration 
 
 ## Network traffic
 
-![Network and data flow: on this computer the tool holds tenant data in memory and writes only the reports, its logs, overrides, trends.db and the rules cache under ProgramData, and the saved setup under LocalAppData. It calls login.microsoftonline.com to sign in, graph.microsoft.com to read the tenant, and github.com for one anonymous download of the rules zip and, when APP-007 or APP-021 is assessed, one of the app list, and when CMP-004, DEV-006, UPD-011 or UPD-013 is assessed, one of the Windows build list. There is no vendor server and no telemetry.](images/network.svg)
+<img width="720" height="340" alt="network" src="https://github.com/user-attachments/assets/db4ad7e2-24d8-427d-9332-8601d941e400" />
 
 | Destination | Why | What is sent |
 |---|---|---|
