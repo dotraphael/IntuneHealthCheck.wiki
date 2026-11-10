@@ -100,7 +100,7 @@ Every rule declares a type.
 
 The weights and thresholds come from the rule pack's `scoring.json`, so a new rule pack can change them. The figures here are the ones the published rule pack carries.
 
-![How the score is worked out: each finding scores its severity weight times its exposure factor, 0.4 plus 0.6 times the share of devices affected, times its confidence weight. Each domain starts at 100 and loses the scores of its findings, never going below 0. The overall score is the average of the domain scores, and its band is the maturity level: Initial below 40, Developing from 40, Defined from 60, Managed from 75 and Optimised from 90.](images/scoring.svg)
+<img width="720" height="576" alt="scoring" src="https://github.com/user-attachments/assets/db36641d-fbbc-4f99-82fd-62b5a9304741" />
 
 **A finding** scores its severity weight, scaled by its exposure and by its confidence:
 
