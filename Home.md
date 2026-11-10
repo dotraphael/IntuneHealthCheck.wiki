@@ -30,7 +30,7 @@ The tool is free. It has no licence, no vendor server and no telemetry. It reads
 
 Every run, from the interface or the command line, takes the same eight steps. Steps 4 to 6 hold your tenant's data in memory only, and nothing about the run is sent anywhere.
 
-![What a run does: get the rules, sign in with your app registration, check the permissions, read the tenant from Graph into memory, evaluate each rule in a sandbox, score, write the Word and PDF reports, and record the trend in trends.db.](images/run.svg)
+<img width="720" height="324" alt="run" src="https://github.com/user-attachments/assets/62bb09f2-5a3f-4e59-82ad-ee3e2402728e" />
 
 If no rules can be found, or sign-in fails, the run stops with an [error code](Error-codes). A missing permission does not stop it: the rules that need it are skipped and listed on the report's coverage page.
 
